@@ -1,3 +1,7 @@
 name = "reatrix-sitemap-gmc"
 main = "index.js"
 compatibility_date = "2026-03-30"
+
+[[routes]]
+pattern = "www.reatrixshop.com/product-sitemap.xml"
+zone_name = "reatrixshop.com"
